@@ -1,13 +1,13 @@
 ### Hi, I'm Snseam
 
-I build tools that let AI agents do real work: in the browser, in Figma, and in research workflows.
+I build local-first tools for AI agents.
 
-**Tools**
-- [boss-zhipin-mcp](https://github.com/Snseam/boss-zhipin-mcp): recruiting on BOSS Zhipin from any MCP client (BOSS 直聘招聘自动化)
-- [EpochDesk](https://github.com/Snseam/EpochDesk): a native macOS workbench for ML research, with GPUs, experiments, papers and coding agents in one window
-- [code-figma-mirror](https://github.com/Snseam/code-figma-mirror): turns running frontend code into editable Figma components, and syncs design changes back to CSS
-- [harnessorbit](https://github.com/Snseam/harnessorbit): coordinates coding agents in isolated Git worktrees and verifies their changes independently
+**Building**
+- [boss-zhipin-mcp](https://github.com/Snseam/boss-zhipin-mcp) - Track candidates and draft follow-ups for BOSS 直聘 recruiters
+- [EpochDesk](https://github.com/Snseam/EpochDesk) - A native macOS workbench for ML research
+- [code-figma-mirror](https://github.com/Snseam/code-figma-mirror) - Running frontend code to editable Figma, and back to CSS
+- [harnessorbit](https://github.com/Snseam/harnessorbit) - Run coding agents in isolated worktrees, then verify their work
 
-**Research guides**
-- [awesome-agent-memory](https://github.com/Snseam/awesome-agent-memory): papers, products and benchmarks on long-term memory for LLM agents
-- [awesome-ai-scientist](https://github.com/Snseam/awesome-ai-scientist): AI Scientist systems, papers and benchmarks
+**Curating**
+- [awesome-agent-memory](https://github.com/Snseam/awesome-agent-memory) - Papers, products and benchmarks on agent memory
+- [awesome-ai-scientist](https://github.com/Snseam/awesome-ai-scientist) - AI Scientist systems, papers and benchmarks
